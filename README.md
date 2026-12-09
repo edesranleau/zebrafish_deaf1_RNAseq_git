@@ -35,7 +35,7 @@ Directory Descriptions:
 •	data_raw/: Original downloaded RNA-seq count files.
 •	data_processed/: Cleaned and processed data used for downstream analysis.
 •	results/: General analysis outputs.
-•	results_plots/: Figures and visualizations generated during the analysis.
+•	results_plots/: Figures (display item of merit) generated during the analysis.
 •	scripts/: R scripts containing the analysis workflow.
 
 Software and Packages:
